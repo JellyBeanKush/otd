@@ -1,5 +1,12 @@
 [
   {
+    "year": "1972",
+    "event": "Atari officially released Pong, marking the dawn of the commercial video game era. This simple table-tennis simulation became a cultural phenomenon and laid the foundation for the entire gaming industry.",
+    "link": "https://en.wikipedia.org/wiki/Atari%2C_Inc.",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Atari_logo_alt.svg/330px-Atari_logo_alt.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "November 29, 2026"
+  },
+  {
     "year": "1925",
     "event": "The Grand Ole Opry made its debut on the radio as the WSM Barn Dance in Nashville. It would go on to become the most famous stage in country music history.",
     "link": "https://en.wikipedia.org/wiki/Grand_Ole_Opry",
