@@ -1,7 +1,7 @@
 {
-  "year": "1972",
-  "event": "Atari officially released Pong, marking the dawn of the commercial video game era. This simple table-tennis simulation became a cultural phenomenon and laid the foundation for the entire gaming industry.",
-  "link": "https://en.wikipedia.org/wiki/Atari%2C_Inc.",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Atari_logo_alt.svg/330px-Atari_logo_alt.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "November 29, 2026"
+  "year": "2020",
+  "event": "The iconic Arecibo Telescope in Puerto Rico suffered a catastrophic structural collapse. This event marked the end of the legendary observatory's decades-long contribution to astronomy and SETI research.",
+  "link": "https://en.wikipedia.org/wiki/Arecibo_Telescope",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Arecibo_Observatory_Aerial_View.jpg/330px-Arecibo_Observatory_Aerial_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "November 30, 2026"
 }
