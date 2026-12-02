@@ -1,7 +1,7 @@
 {
-  "year": "2020",
-  "event": "The iconic Arecibo Telescope in Puerto Rico suffered a catastrophic structural collapse. This event marked the end of the legendary observatory's decades-long contribution to astronomy and SETI research.",
-  "link": "https://en.wikipedia.org/wiki/Arecibo_Telescope",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Arecibo_Observatory_Aerial_View.jpg/330px-Arecibo_Observatory_Aerial_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "November 30, 2026"
+  "year": "1982",
+  "event": "Barney Clark became the first person to receive a permanent artificial heart at the University of Utah. This pioneering medical technology marked a major milestone in bioengineering and human survival.",
+  "link": "https://en.wikipedia.org/wiki/University_of_Utah",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/University_of_Utah_seal.svg/330px-University_of_Utah_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 2, 2026"
 }
