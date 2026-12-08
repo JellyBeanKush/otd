@@ -1,5 +1,12 @@
 [
   {
+    "year": "2013",
+    "event": "Rock band Metallica performed a historic concert in Antarctica. This incredible feat made them the first musical act to ever perform live on all seven continents.",
+    "link": "https://en.wikipedia.org/wiki/Metallica",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Metallica_March_2024.jpg/330px-Metallica_March_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 7, 2026"
+  },
+  {
     "year": "1999",
     "event": "The Recording Industry Association of America filed a lawsuit against Napster for copyright infringement. This landmark case challenged the legality of peer-to-peer file-sharing services and changed the future of music distribution.",
     "link": "https://en.wikipedia.org/wiki/A%26M_Records%2C_Inc._v._Napster%2C_Inc.",
