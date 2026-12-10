@@ -1,5 +1,12 @@
 [
   {
+    "year": "1993",
+    "event": "The final shift at Wearmouth Colliery brought an end to 156 years of coal mining history in Sunderland. This event signaled the closing of the historic County Durham coalfield, which had been in operation since the Middle Ages.",
+    "link": "https://en.wikipedia.org/wiki/Monkwearmouth_Colliery",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wearmouth_Colliery%2C_miners_in_cage.jpg/330px-Wearmouth_Colliery%2C_miners_in_cage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 9, 2026"
+  },
+  {
     "year": "1968",
     "event": "Douglas Engelbart held 'The Mother of All Demos' to reveal revolutionary computing concepts. He publicly debuted the computer mouse, hypertext, and a graphical user interface for the first time.",
     "link": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
