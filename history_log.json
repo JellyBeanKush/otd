@@ -1,5 +1,12 @@
 [
   {
+    "year": "1901",
+    "event": "Guglielmo Marconi achieves a milestone in communications technology by successfully receiving the first transatlantic radio signal. The signal, the letter \"S\" in Morse code, was transmitted across the Atlantic to Newfoundland.",
+    "link": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Guglielmo_Marconi.jpg/330px-Guglielmo_Marconi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 11, 2026"
+  },
+  {
     "year": "2009",
     "event": "Finnish game developer Rovio Entertainment released the hit mobile game Angry Birds internationally on iOS. It quickly became a global pop-culture phenomenon and a staple of early smartphone gaming.",
     "link": "https://en.wikipedia.org/wiki/Rovio_Entertainment",
