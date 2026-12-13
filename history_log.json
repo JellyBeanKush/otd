@@ -1,5 +1,12 @@
 [
   {
+    "year": "1962",
+    "event": "NASA launched Relay 1, which served as a groundbreaking active repeater communications satellite. This mission paved the way for modern global satellite communications and live television broadcasting.",
+    "link": "https://en.wikipedia.org/wiki/NASA",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 12, 2026"
+  },
+  {
     "year": "1901",
     "event": "Guglielmo Marconi achieves a milestone in communications technology by successfully receiving the first transatlantic radio signal. The signal, the letter \"S\" in Morse code, was transmitted across the Atlantic to Newfoundland.",
     "link": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
