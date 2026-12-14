@@ -1,7 +1,7 @@
 {
-  "year": "1962",
-  "event": "NASA launched Relay 1, which served as a groundbreaking active repeater communications satellite. This mission paved the way for modern global satellite communications and live television broadcasting.",
-  "link": "https://en.wikipedia.org/wiki/NASA",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 12, 2026"
+  "year": "1948",
+  "event": "Thomas T. Goldsmith Jr. and Estle Ray Mann were granted a patent for the earliest known interactive electronic game. This cathode-ray tube amusement device laid the foundational technology for future video gaming.",
+  "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/27/Thomas_Toliver_Goldsmith_Jr._1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "datePosted": "December 13, 2026"
 }
