@@ -1,5 +1,12 @@
 [
   {
+    "year": "1939",
+    "event": "The legendary film 'Gone with the Wind' held its grand premiere in Atlanta. It remains the highest-grossing film in history when adjusted for inflation.",
+    "link": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/330px-Poster_-_Gone_With_the_Wind_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 15, 2026"
+  },
+  {
     "year": "1948",
     "event": "Thomas T. Goldsmith Jr. and Estle Ray Mann were granted a patent for the earliest known interactive electronic game. This cathode-ray tube amusement device laid the foundational technology for future video gaming.",
     "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
