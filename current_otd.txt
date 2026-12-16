@@ -1,7 +1,7 @@
 {
-  "year": "1939",
-  "event": "The legendary film 'Gone with the Wind' held its grand premiere in Atlanta. It remains the highest-grossing film in history when adjusted for inflation.",
-  "link": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/330px-Poster_-_Gone_With_the_Wind_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 15, 2026"
+  "year": "1997",
+  "event": "Over 600 Japanese children suffered from photosensitive epileptic seizures after watching a specific episode of the Pokémon anime. The incident became a famous cautionary tale regarding animation techniques and television broadcasting safety.",
+  "link": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm/250px-Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm.jpg",
+  "datePosted": "December 16, 2026"
 }
