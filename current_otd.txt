@@ -1,7 +1,7 @@
 {
-  "year": "1997",
-  "event": "Over 600 Japanese children suffered from photosensitive epileptic seizures after watching a specific episode of the Pokémon anime. The incident became a famous cautionary tale regarding animation techniques and television broadcasting safety.",
-  "link": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm/250px-Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm.jpg",
-  "datePosted": "December 16, 2026"
+  "year": "1989",
+  "event": "The long-running animated sitcom The Simpsons made its television debut with the holiday-themed episode Simpsons Roasting on an Open Fire. The show quickly became a massive cultural phenomenon and remains one of the longest-running scripted series in American history.",
+  "link": "https://en.wikipedia.org/wiki/The_Simpsons",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/330px-The_Simpsons_yellow_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 17, 2026"
 }
