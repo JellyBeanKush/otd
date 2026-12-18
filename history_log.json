@@ -1,5 +1,12 @@
 [
   {
+    "year": "1932",
+    "event": "The Chicago Bears defeated the Portsmouth Spartans in the very first NFL playoff game. This historic victory secured the league championship for the team.",
+    "link": "https://en.wikipedia.org/wiki/Chicago_Bears",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/15/Chicago_Bears_logo_primary.svg/330px-Chicago_Bears_logo_primary.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 18, 2026"
+  },
+  {
     "year": "1989",
     "event": "The long-running animated sitcom The Simpsons made its television debut with the holiday-themed episode Simpsons Roasting on an Open Fire. The show quickly became a massive cultural phenomenon and remains one of the longest-running scripted series in American history.",
     "link": "https://en.wikipedia.org/wiki/The_Simpsons",
