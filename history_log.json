@@ -1,5 +1,12 @@
 [
   {
+    "year": "1951",
+    "event": "The Experimental Breeder Reactor-I in Arco, Idaho, became the first nuclear power plant to generate electricity. This historic milestone provided enough power to illuminate four light bulbs.",
+    "link": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cf/EBR-1%2C_August_2012.jpg/330px-EBR-1%2C_August_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 20, 2026"
+  },
+  {
     "year": "1932",
     "event": "The BBC Empire Service was launched as the first international radio broadcast platform for the British Empire. This service later evolved into the iconic BBC World Service.",
     "link": "https://en.wikipedia.org/wiki/BBC_World_Service",
