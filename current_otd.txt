@@ -1,7 +1,7 @@
 {
-  "year": "1968",
-  "event": "Apollo 8 launched from the Kennedy Space Center to mark the first human journey to another celestial body. The mission successfully placed its crew on a lunar trajectory, setting the stage for future moon landings.",
-  "link": "https://en.wikipedia.org/wiki/Apollo_program",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/330px-Apollo_program.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 21, 2026"
+  "year": "2016",
+  "event": "A medical breakthrough study confirmed the VSV-EBOV vaccine was highly effective against the Ebola virus. This marked a historic milestone as the first proven vaccine to combat the deadly disease.",
+  "link": "https://en.wikipedia.org/wiki/RVSV-ZEBOV_vaccine",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ebola_virus_em.png/330px-Ebola_virus_em.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 22, 2026"
 }
