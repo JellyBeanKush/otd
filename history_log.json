@@ -1,5 +1,12 @@
 [
   {
+    "year": "1947",
+    "event": "The transistor was first demonstrated at Bell Laboratories, marking a pivotal moment in electronics history. This invention paved the way for the modern digital age and the miniaturization of technology.",
+    "link": "https://en.wikipedia.org/wiki/Transistor",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Transbauformen.jpg/330px-Transbauformen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 23, 2026"
+  },
+  {
     "year": "2016",
     "event": "A medical breakthrough study confirmed the VSV-EBOV vaccine was highly effective against the Ebola virus. This marked a historic milestone as the first proven vaccine to combat the deadly disease.",
     "link": "https://en.wikipedia.org/wiki/RVSV-ZEBOV_vaccine",
