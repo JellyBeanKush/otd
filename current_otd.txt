@@ -1,7 +1,7 @@
 {
-  "year": "1947",
-  "event": "The transistor was first demonstrated at Bell Laboratories, marking a pivotal moment in electronics history. This invention paved the way for the modern digital age and the miniaturization of technology.",
-  "link": "https://en.wikipedia.org/wiki/Transistor",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Transbauformen.jpg/330px-Transbauformen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 23, 2026"
+  "year": "1979",
+  "event": "The European Space Agency successfully launches its first Ariane 1 rocket from the Guiana Space Centre. This mission marked the beginning of Europe's autonomous access to space.",
+  "link": "https://en.wikipedia.org/wiki/Ariane_1",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ariane_1_Le_Bourget_FRA_001.jpg/330px-Ariane_1_Le_Bourget_FRA_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 24, 2026"
 }
