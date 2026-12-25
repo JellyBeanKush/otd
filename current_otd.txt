@@ -1,7 +1,7 @@
 {
-  "year": "1979",
-  "event": "The European Space Agency successfully launches its first Ariane 1 rocket from the Guiana Space Centre. This mission marked the beginning of Europe's autonomous access to space.",
-  "link": "https://en.wikipedia.org/wiki/Ariane_1",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ariane_1_Le_Bourget_FRA_001.jpg/330px-Ariane_1_Le_Bourget_FRA_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 24, 2026"
+  "year": "2021",
+  "event": "The James Webb Space Telescope was successfully launched, marking a new era in space exploration. It is designed to capture images of the universe's earliest stars.",
+  "link": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/JWST_spacecraft_model_3.png/330px-JWST_spacecraft_model_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 25, 2026"
 }
