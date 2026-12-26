@@ -1,5 +1,12 @@
 [
   {
+    "year": "1963",
+    "event": "The Beatles released 'I Want to Hold Your Hand' and 'I Saw Her Standing There' in the United States. This pivotal moment launched the global phenomenon known as Beatlemania.",
+    "link": "https://en.wikipedia.org/wiki/The_Beatles",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/330px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "December 26, 2026"
+  },
+  {
     "year": "2021",
     "event": "The James Webb Space Telescope was successfully launched, marking a new era in space exploration. It is designed to capture images of the universe's earliest stars.",
     "link": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
