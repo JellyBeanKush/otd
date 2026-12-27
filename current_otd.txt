@@ -1,7 +1,7 @@
 {
-  "year": "1963",
-  "event": "The Beatles released 'I Want to Hold Your Hand' and 'I Saw Her Standing There' in the United States. This pivotal moment launched the global phenomenon known as Beatlemania.",
-  "link": "https://en.wikipedia.org/wiki/The_Beatles",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/330px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 26, 2026"
+  "year": "1999",
+  "event": "Burger King issued a mass recall of promotional plastic Poké Ball toys. The move followed safety concerns regarding the containers posing a choking hazard to children.",
+  "link": "https://en.wikipedia.org/wiki/Burger_King",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Burger_King_2020.svg/330px-Burger_King_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 27, 2026"
 }
