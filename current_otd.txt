@@ -1,7 +1,7 @@
 {
-  "year": "1895",
-  "event": "The Lumière brothers held their first public cinema screening for a paying audience at the Grand Cafe in Paris. This groundbreaking event marked the birth of modern commercial cinematography.",
-  "link": "https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers",
-  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lumi%C3%A8re_brothers.jpg/330px-Lumi%C3%A8re_brothers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "datePosted": "December 28, 2026"
+  "year": "1913",
+  "event": "Director Cecil B. DeMille begins production on The Squaw Man in Hollywood. This production marks the creation of the first feature-length film in the legendary movie hub.",
+  "link": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Demille_-_c1920_%283x4_cropped%29.JPG/330px-Demille_-_c1920_%283x4_cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "December 29, 2026"
 }
