@@ -1,5 +1,12 @@
 [
   {
+    "year": "1995",
+    "event": "The beloved comic strip Calvin and Hobbes concludes its run after a ten-year legacy. It remains one of the most culturally significant and widely syndicated strips in newspaper history.",
+    "link": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b2/Calvin_and_Hobbes_Original.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "datePosted": "December 31, 2026"
+  },
+  {
     "year": "1927",
     "event": "The Ginza Line opened in Tokyo, marking the birth of the first subway system in Asia. This revolutionary transit project transformed urban transportation in Japan.",
     "link": "https://en.wikipedia.org/wiki/Ginza_Line",
