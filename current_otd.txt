@@ -1,7 +1,7 @@
 {
-  "year": "1995",
-  "event": "The beloved comic strip Calvin and Hobbes concludes its run after a ten-year legacy. It remains one of the most culturally significant and widely syndicated strips in newspaper history.",
-  "link": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
-  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b2/Calvin_and_Hobbes_Original.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "datePosted": "December 31, 2026"
+  "year": "2024",
+  "event": "Disney's copyright protection on the iconic cartoon Steamboat Willie officially expired. This landmark cultural shift allowed the original version of Mickey Mouse to enter the public domain.",
+  "link": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Steamboat_Willie_1928_Poster.png/330px-Steamboat_Willie_1928_Poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datePosted": "January 1, 2027"
 }
