@@ -1,5 +1,12 @@
 [
   {
+    "year": "1921",
+    "event": "The landmark science fiction play R.U.R. by Karel Čapek premiered in Hradec Králové. This play is historically significant for introducing the term 'robot' to the global lexicon.",
+    "link": "https://en.wikipedia.org/wiki/R.U.R.",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg/330px-Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "datePosted": "January 2, 2027"
+  },
+  {
     "year": "2024",
     "event": "Disney's copyright protection on the iconic cartoon Steamboat Willie officially expired. This landmark cultural shift allowed the original version of Mickey Mouse to enter the public domain.",
     "link": "https://en.wikipedia.org/wiki/Steamboat_Willie",
